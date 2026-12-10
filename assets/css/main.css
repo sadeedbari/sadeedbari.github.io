@@ -391,41 +391,6 @@ h6 {
 }
 
 /*--------------------------------------------------------------
-# Preloader
---------------------------------------------------------------*/
-#preloader {
-  position: fixed;
-  inset: 0;
-  z-index: 999999;
-  overflow: hidden;
-  background: var(--background-color);
-  transition: all 0.6s ease-out;
-}
-
-#preloader:before {
-  content: "";
-  position: fixed;
-  top: calc(50% - 30px);
-  left: calc(50% - 30px);
-  border: 6px solid #ffffff;
-  border-color: var(--accent-color) transparent var(--accent-color) transparent;
-  border-radius: 50%;
-  width: 60px;
-  height: 60px;
-  animation: animate-preloader 1.5s linear infinite;
-}
-
-@keyframes animate-preloader {
-  0% {
-    transform: rotate(0deg);
-  }
-
-  100% {
-    transform: rotate(360deg);
-  }
-}
-
-/*--------------------------------------------------------------
 # Scroll Top Button
 --------------------------------------------------------------*/
 .scroll-top {
@@ -1572,4 +1537,91 @@ section,
 --------------------------------------------------------------*/
 .starter-section {
   /* Add your styles here */
+}
+
+/*--------------------------------------------------------------
+# Site buttons, hero CTAs, contact actions
+--------------------------------------------------------------*/
+.hero .hero-tagline {
+  max-width: 760px;
+  margin: 14px 0 0;
+  font-size: 24px;
+  line-height: 1.35;
+}
+
+.hero .hero-also {
+  margin: 8px 0 0;
+  font-size: 20px;
+}
+
+.hero .hero-cta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.btn-site {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 22px;
+  border: 2px solid var(--accent-color);
+  border-radius: 6px;
+  font-family: var(--nav-font);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.2;
+  text-decoration: none;
+  transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.btn-site-primary {
+  background: var(--accent-color);
+  color: var(--contrast-color);
+}
+
+.btn-site-primary:hover {
+  background: color-mix(in srgb, var(--accent-color), #000 15%);
+  border-color: color-mix(in srgb, var(--accent-color), #000 15%);
+  color: var(--contrast-color);
+}
+
+.btn-site-outline {
+  background: transparent;
+  color: var(--accent-color);
+}
+
+.hero .btn-site-outline {
+  color: #fff;
+  border-color: rgba(255, 255, 255, 0.85);
+}
+
+.btn-site-outline:hover {
+  background: var(--accent-color);
+  border-color: var(--accent-color);
+  color: var(--contrast-color);
+}
+
+.resume-actions {
+  margin: 22px 0 0;
+}
+
+.contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 6px;
+}
+
+.contact .contact-note {
+  margin: 20px 0 0;
+  text-align: center;
+  color: color-mix(in srgb, var(--default-color), transparent 30%);
+}
+
+@media (max-width: 767px) {
+  .hero .hero-tagline { font-size: 20px; }
+  .hero .hero-also { font-size: 17px; }
 }
