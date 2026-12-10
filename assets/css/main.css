@@ -1625,3 +1625,19 @@ section,
   .hero .hero-tagline { font-size: 20px; }
   .hero .hero-also { font-size: 17px; }
 }
+
+.services .service-item .service-cta {
+  margin: 10px 0 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--accent-color);
+}
+
+.services .service-item .service-cta i {
+  vertical-align: -1px;
+  transition: transform 0.2s;
+}
+
+.services .service-item:hover .service-cta i {
+  transform: translateX(4px);
+}
